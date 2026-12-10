@@ -1074,6 +1074,14 @@ body.fx-host #updateNotification {
 	white-space: nowrap;
 }
 
+.fx-store-gold {
+	color: #e8c66a;
+	font-size: 11px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
 .fx-store-note {
 	color: #8aa5a0;
 	font-size: 11px;
